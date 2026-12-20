@@ -73,6 +73,7 @@ def delete_todo(todo_id):
         return jsonify({"error": "Task not found."}), 404
     return jsonify({"message": "Task deleted."})
 
+init_db()
+
 if __name__ == "__main__":
-    init_db()
     app.run(debug=True)
